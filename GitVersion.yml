@@ -1,12 +1,11 @@
-mode: ContinuousDelivery
-
-tag-prefix: 'v'
-
-branches:
-  main:
-    regex: ^main$
-    is-release-branch: true
-    increment: Inherit
-
-ignore:
-  sha: []
+calculation:
+  branches:
+    main:
+      increment: Inherit
+      is-release-branch: true
+      regex: ^main$
+  ignore:
+    sha: []
+  mode: ContinuousDelivery
+  tag-prefix: v
+output: {}
