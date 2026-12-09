@@ -1,11 +1,8 @@
 calculation:
   branches:
     main:
-      increment: Inherit
       is-release-branch: true
       regex: ^main$
-  ignore:
-    sha: []
   mode: ContinuousDelivery
   tag-prefix: v
 output: {}
